@@ -1,35 +1,21 @@
-Pexte ソフトウェア ご利用ルール / Pexte Software Terms of Use
-Copyright (c) 2025-2026 Pexte Inc. All rights reserved.
+MIT License
 
-このリポジトリと Releases のファイルは、Pexte のデバイスを
-アップデートするために置いています。
+Copyright (c) 2026 Pexte
 
-【してよいこと】
-・自分の Pexte デバイスのアップデートに使うこと
-・自分用の控え（バックアップ）を作ること
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-【してはいけないこと】（Pexte Inc. の許可がない場合）
-・ファイルを売ること（転売）
-・ファイルを、ほかの人に配ること、ほかの場所にのせること
-・中身を変えた物を、売ることや配ること
-・自分が作った物だと言うこと
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-ファイルの中に入っている、ほかの人が作った部品（オープンソースなど）には、
-その部品のルールが使われます。
-
-公式の販売場所は、Pexte の BOOTH と itch.io だけです。
-
-------------------------------------------------------------------------
-
-The files in this repository and its Releases are provided only for
-updating Pexte devices.
-
-You may use them to update your own Pexte device and keep a personal backup.
-
-Without permission from Pexte Inc., you may not sell or resell the files,
-redistribute or re-upload them, sell or share modified versions, or claim
-that you made them.
-
-Third-party components included in the files remain under their own licenses.
-
-The software is provided "as is", without warranty of any kind.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
