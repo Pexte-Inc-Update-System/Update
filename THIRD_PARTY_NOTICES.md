@@ -18,6 +18,7 @@ It does not cover the following:
 - https://extensions.penguinmod.com/extensions/Faunks/Blobs.js
 - https://extensions.penguinmod.com/extensions/Gen1x/iris-text.js
 - https://extensions.penguinmod.com/extensions/Gen1x/storage_plus.js
+- https://extensions.penguinmod.com/extensions/LordCat0/ProjectInterfaces.js
 - https://extensions.penguinmod.com/extensions/MubiLop/authpenguin.js
 - https://extensions.penguinmod.com/extensions/SharkPool/Sound-Waves.js
 - https://extensions.penguinmod.com/extensions/TheShovel/shoveldebugger.js
@@ -34,8 +35,10 @@ It does not cover the following:
 - https://extensions.turbowarp.org/PwLDev/vibration.js
 - https://extensions.turbowarp.org/SamuelLouf/Geolocation.js
 - https://extensions.turbowarp.org/TheShovel/CustomStyles.js
+- https://extensions.turbowarp.org/XeroName/Deltatime.js
 - https://extensions.turbowarp.org/XmerOriginals/closecontrol.js
 - https://extensions.turbowarp.org/battery.js
+- https://extensions.turbowarp.org/iframe.js
 - https://extensions.turbowarp.org/navigator.js
 - https://extensions.turbowarp.org/numerical-encoding-2.js
 - https://extensions.turbowarp.org/obviousAlexC/SensingPlus.js
@@ -55,4 +58,9 @@ It does not cover the following:
 - https://sharkpool-sp.github.io/SharkPools-Extensions/extension-code/Time-Calculation.js
 - https://sharkpool-sp.github.io/SharkPools-Extensions/extension-code/Timezones.js
 - https://sharkpool-sp.github.io/SharkPools-Extensions/extension-code/Tune-Shark-V3.js
+- https://sharkpools-extensions.vercel.app/extension-code/DOM-Selector.js
+- https://sharkpools-extensions.vercel.app/extension-code/Geolocation.js
+- https://sharkpools-extensions.vercel.app/extension-code/My-Blocks-Plus.js
+- https://sharkpools-extensions.vercel.app/extension-code/Scratch-Utilities.js
+- https://sharkpools-extensions.vercel.app/extension-code/Sty-Lists.js
 - https://snail-ide.js.org/browserandosinfo.js
