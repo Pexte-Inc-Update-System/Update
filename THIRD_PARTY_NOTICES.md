@@ -1,16 +1,15 @@
 # Notices
 
-The MIT License in `LICENSE` covers the parts made by Pexte: the projects in `source/` (PenguinMod `.pmp` files) and the extensions inside them whose names start with `pexte`.
+The terms in `LICENSE` cover the parts made by Pexte, including the extensions whose names start with `pexte`.
 
-It does not cover the following:
+They do not cover the following:
 
 - Extensions made by other people. The projects load them from the addresses below, and each one keeps its own license.
 - PenguinMod, Scratch, TurboWarp and other libraries packed inside the HTML files. Each one keeps its own license.
 - Names, logos, pictures, characters, sounds and fonts that belong to other companies or people.
 - `PextePhone.Genshin.Impact.html` in Releases. Its Genshin Impact material belongs to HoYoverse.
-- Files in this repository or in Releases that are not built from the projects in `source/`.
 
-「LICENSE」の MIT License は、Pexte が作った部分（`source/` のプロジェクトと、名前が `pexte` で始まる拡張機能）が対象です。ほかの方が作った拡張機能・部品、他社の名前・ロゴ・絵・音・文字、原神版、`source/` にない製品は対象ではなく、それぞれの権利者のルールに従います。
+「LICENSE」のルールは、Pexte が作った部分（名前が `pexte` で始まる拡張機能をふくむ）が対象です。ほかの方が作った拡張機能・部品、他社の名前・ロゴ・絵・音・文字、原神版は対象ではなく、それぞれの権利者のルールに従います。
 
 ## Extensions loaded from other sites
 
